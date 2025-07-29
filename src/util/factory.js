@@ -380,9 +380,14 @@ function plotLoading(content) {
     plotBanner(content, bannerText)
     plotFooter(content)
   } else {
-    document.querySelector('.helper-description > p').style.display = 'none'
-    document.querySelector('.input-sheet-form').style.display = 'none'
-    document.querySelector('.helper-description .loader-text').style.display = 'block'
+    const helperDescP = document.querySelector('.helper-description > p');
+    if (helperDescP) helperDescP.style.display = 'none';
+
+    const inputSheetForm = document.querySelector('.input-sheet-form');
+    if (inputSheetForm) inputSheetForm.style.display = 'none';
+
+    const loaderText = document.querySelector('.helper-description .loader-text');
+    if (loaderText) loaderText.style.display = 'block';
   }
 }
 

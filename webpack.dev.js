@@ -31,6 +31,18 @@ module.exports = merge(common, {
   performance: {
     hints: false,
   },
+  devServer: {
+    host: '0.0.0.0',
+    port: 8082,
+    static: {
+      directory: __dirname + '/files',
+      publicPath: '/files',
+    },
+    allowedHosts: 'all',
+    headers: {
+      'Access-Control-Allow-Origin': '*',
+    },
+  },
   module: {
     rules: [
       {
