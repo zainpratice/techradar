@@ -251,3 +251,4 @@ To run End to End tests, start the dev server and follow the required steps belo
 
 After building it will start on `localhost:8080`.
 # dg1-techradar
+# Build-techradar
